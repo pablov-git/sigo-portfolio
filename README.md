@@ -2,6 +2,8 @@
 
 Standalone frontend version of SI-GO, a platform for connecting individuals, organizations, and companies through social impact projects and challenges.
 
+[View the live demo](https://sigo-portfolio.vercel.app/)
+
 ## Demo Mode
 
 The original backend is not included in this repository. The application uses a simulated in-browser API with fictional data. Operations are preserved during the session and reset when the page is reloaded.
